@@ -1,0 +1,2 @@
+// Supabase Project Settings > API. ใช้เฉพาะ anon/publishable key ห้ามใส่ service_role key
+window.MJUIC_CONFIG={SUPABASE_URL:"ใส่_SUPABASE_PROJECT_URL",SUPABASE_ANON_KEY:"ใส่_SUPABASE_PUBLISHABLE_OR_ANON_KEY"};
